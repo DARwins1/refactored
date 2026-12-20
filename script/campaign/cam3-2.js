@@ -79,6 +79,28 @@ function alphaWarning()
 		repair: 60,
 		repairPos: camMakePos("healthRetreatPos")
 	});
+	camCallOnce("eastHarbinger");
+	camCallOnce("westHarbinger");
+}
+
+function eastHarbinger()
+{
+	camManageGroup(camMakeGroup("NXEharbinger"), CAM_ORDER_ATTACK, {
+		pullTime: camSecondsToMilliseconds(6),
+		fallback: camMakePos("eastFallbackPos"),
+		repair: 80,
+		repairPos: camMakePos("eastFallbackPos")
+	});
+}
+
+function westHarbinger()
+{
+	camManageGroup(camMakeGroup("NXWharbinger"), CAM_ORDER_ATTACK, {
+		pullTime: camSecondsToMilliseconds(6),
+		fallback: camMakePos("flamerGroup"),
+		repair: 80,
+		repairPos: camMakePos("flamerGroup")
+	});
 }
 
 //Reinforcements not available until team Alpha brief about VTOLS.
@@ -134,7 +156,7 @@ function phantomFactorySE()
 	const droids = [
 		cTempl.nxhserh, // 1 Seraph Missile
 		cTempl.nxlflash, cTempl.nxlflash, cTempl.nxlflash, cTempl.nxlflash, // 4 Flashlights
-		cTempl.nxmrailh, cTempl.nxmrailh, // 2 Rail Guns
+		cTempl.nxhharh, cTempl.nxhharh, // 2 Harbinger Missiles
 		cTempl.nxmscouh, cTempl.nxmscouh, // 2 Scourge Missiles
 		cTempl.nxmplash, cTempl.nxmplash, // 2 Plasmite Flamers
 	];
@@ -261,6 +283,7 @@ function eventStartLevel()
 	hackAddMessage("C3-2_OBJ1", PROX_MSG, CAM_HUMAN_PLAYER);
 
 	queue("cyborgAttack", camChangeOnDiff(camMinutesToMilliseconds(2)));
+	queue("camCallOnce", camChangeOnDiff(camMinutesToMilliseconds(2.25)), "eastHarbinger");
 	queue("camCallOnce", camMinutesToMilliseconds(10), "alphaWarning");
 
 	setTimer("phantomFactoryNE", camChangeOnDiff(camMinutesToMilliseconds(4.5)));

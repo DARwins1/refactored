@@ -50,7 +50,7 @@ const mis_Labels = {
 	southwestEntrance: {x: 6, y: 124, x2: 10, y2: 125},
 	southEntrance: {x: 50, y: 124, x2: 54, y2: 125},
 	southeastEntrance: {x: 122, y: 124, x2: 125, y2: 125},
-	vtolRemovePos: {x: 127, y: 64},
+	vtolRemovePos: {x: 127, y: 52},
 	vtolSpawnPos1: {x: 99, y: 1},
 	vtolSpawnPos2: {x: 127, y: 65},
 	vtolSpawnPos3: {x: 127, y: 28},

@@ -145,7 +145,7 @@
             "Dual-mounted anti-tank rocket launchers",
             "Damage type: Anti-Tank",
             "Effective against: Vehicles",
-            "Ineffective against: Cyborgs and structures",
+            "Ineffective against: Infantry and structures",
             "Greater accuracy at longer ranges"
         ]
     },
@@ -675,6 +675,35 @@
             "Armored guard tower with Tank Killer Rocket",
             "Automatically targets enemies within sensor range",
             "Defensive Strength: Hard"
+        ]
+    },
+    "RES_W_MIS_AT_IDF": {
+        "id": "RES_W_MIS_AT_IDF",
+        "imdName": "MICAPSUL.PIE",
+        "sequenceName": "res_weapons.ogg",
+        "text": [
+            "New Weapon Turret Available",
+            "Long range launcher firing rapid anti-tank mini-missiles",
+            "Damage type: Anti-Tank",
+            "Effective against: Vehicles",
+            "Ineffective against: Cyborgs and structures",
+            "Indirect weapon; does not require line of sight to a target and can be assigned to a sensor",
+            "Greater accuracy at longer ranges",
+            "Has a long weapon range",
+            "Must be stationary to fire",
+            "Unable to fire at enemies that are within a close proximity",
+            "Obsoletes Ballista"
+        ]
+    },
+    "RES_EMP_AT_IDF": {
+        "id": "RES_EMP_AT_IDF",
+        "imdName": "MICAPSUL.PIE",
+        "sequenceName": "res_struttech.ogg",
+        "text": [
+            "New Defensive Structure Available",
+            "Armored strongpoint with Harbinger Missile",
+            "Automatically targets enemies in range",
+            "Defensive Strength: Medium"
         ]
     }
 }

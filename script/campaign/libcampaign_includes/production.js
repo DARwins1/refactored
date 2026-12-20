@@ -524,9 +524,8 @@ function __checkEnemyFactoryProductionTick()
 			const droids = enumGroup(__camFactoryInfo[flabel].group);
 			if (droids.length > 0)
 			{
-				camManageGroup(__camFactoryInfo[flabel].group, CAM_ORDER_ATTACK);
+				camManageGroup(camMakeGroup(droids), CAM_ORDER_ATTACK);
 			}
-			__camFactoryInfo[flabel].enabled = false;
 		}
 	}
 }

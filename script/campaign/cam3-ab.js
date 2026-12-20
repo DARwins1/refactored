@@ -93,6 +93,7 @@ function sendEdgeMapDroids()
 		"NWPhantomFactory",
 		"SWPhantomFactory",
 		"SPhantomFactory",
+		"SEPhantomFactory",
 	];
 	const truckJobs = [ // NOTE: Truck jobs are paired with entrances
 		truckJob1,
@@ -100,6 +101,7 @@ function sendEdgeMapDroids()
 		truckJob2,
 		truckJob3,
 		truckJob4,
+		truckJob5,
 		truckJob5,
 	];
 
@@ -111,8 +113,8 @@ function sendEdgeMapDroids()
 				cTempl.ncypl, cTempl.ncysc, cTempl.ncyla,
 				cTempl.nxhserh,
 			],
-			[ // Flashlights + Plasmite Flamers
-				cTempl.nxlflash, cTempl.nxmplash
+			[ // Flashlights + Plasmite Flamers + Harbingers
+				cTempl.nxlflash, cTempl.nxmplash, cTempl.nxhharh,
 			],
 			[ // Rail Guns + Scourges
 				cTempl.ncysc, cTempl.ncyla,

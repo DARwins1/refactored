@@ -465,8 +465,8 @@ function phantomFactorySpawn()
 			cTempl.ncypl, cTempl.ncysc, cTempl.ncyla,
 			cTempl.nxhserh,
 		],
-		[ // Pulse Lasers + Plasmite Flamers
-			cTempl.nxmpulseh, cTempl.nxmplash
+		[ // Pulse Lasers + Plasmite Flamers + Harbingers
+			cTempl.nxmpulseh, cTempl.nxmplash, cTempl.nxhharh,
 		],
 		[ // Rail Guns + Scourges
 			cTempl.ncysc, cTempl.ncyla,

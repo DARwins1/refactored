@@ -43,12 +43,15 @@ function setupLandGroups()
 			camMakePos("hoverPos4"),
 		],
 		interval: camSecondsToMilliseconds(25),
+		pullTime: camSecondsToMilliseconds(4),
+		fallback: camMakePos("NWTankGroup"),
 		repair: 80,
 	});
 
 	camManageGroup(camMakeGroup(tanks), CAM_ORDER_ATTACK);
 
 	camManageGroup(camMakeGroup("WCyborgGroup"), CAM_ORDER_ATTACK, {
+		pullTime: camSecondsToMilliseconds(4),
 		fallback: camMakePos("WCybPos"),
 		morale: 60,
 		radius: 10,
@@ -136,7 +139,7 @@ function eventStartLevel()
 			assembly: "COHeavyFacL-b2Assembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 4,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(70)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(65)),
 			data: {
 				repair: 20,
 			},
@@ -146,7 +149,7 @@ function eventStartLevel()
 			assembly: "COHeavyFacR-b2Assembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 6,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(55)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(75)),
 			data: {
 				repair: 20,
 			},

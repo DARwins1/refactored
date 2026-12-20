@@ -1443,6 +1443,17 @@
             "Missile-MdArt"
         ]
     },
+    "NX-H-ATIDF-Hover": {
+        "body": "Body10MBT",
+        "id": "NX-H-ATIDF-Hover",
+        "name": "Harbinger Vengeance Hover",
+        "propulsion": "hover02",
+        "sensor": "NavGunSensor",
+        "type": "DROID",
+        "weapons": [
+            "Missile-AT-IDF"
+        ]
+    },
     "NX-L-Flash-Hover": {
         "body": "Body3MBT",
         "id": "NX-L-Flash-Hover",

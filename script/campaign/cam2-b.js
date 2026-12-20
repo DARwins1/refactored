@@ -176,7 +176,7 @@ function eventStartLevel()
 			assembly: "COHeavyFacL-b1Assembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 5,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(90)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(100)),
 			data: {
 				repair: 30,
 			},
@@ -186,7 +186,7 @@ function eventStartLevel()
 			assembly: "COHeavyFacR-b1Assembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 5,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(60)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(70)),
 			data: {
 				repair: 30,
 			},
@@ -196,7 +196,7 @@ function eventStartLevel()
 			assembly: "COCybFacL-b2Assembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 4,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(40)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(50)),
 			data: {
 				repair: 40,
 			},
@@ -206,7 +206,7 @@ function eventStartLevel()
 			assembly: "COCybFacR-b2Assembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 4,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(30)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(40)),
 			data: {
 				repair: 40,
 			},
@@ -216,7 +216,7 @@ function eventStartLevel()
 			assembly: "COHeavyFac-b4Assembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 4,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(50)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(60)),
 			data: {
 				repair: 30,
 			},
@@ -226,7 +226,7 @@ function eventStartLevel()
 			assembly: "COCybFac-b4Assembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 4,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(30)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(40)),
 			data: {
 				repair: 40,
 			},

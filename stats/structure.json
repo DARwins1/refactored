@@ -1264,6 +1264,29 @@
         ],
         "width": 1
     },
+    "Emplacement-AT-IDF": {
+        "armour": 10,
+        "breadth": 1,
+        "buildPoints": 400,
+        "buildPower": 325,
+        "ecmID": "ZNULLECM",
+        "height": 1,
+        "hitpoints": 400,
+        "id": "Emplacement-AT-IDF",
+        "name": "Harbinger Missile Emplacement",
+        "resistance": 300,
+        "sensorID": "DefaultSensor1Mk1",
+        "strength": "HARD",
+        "structureModel": [
+            "BLHARDPT.PIE"
+        ],
+        "thermal": 10,
+        "type": "DEFENSE",
+        "weapons": [
+            "Missile-AT-IDF"
+        ],
+        "width": 1
+    },
     "Emplacement-MRL-pit": {
         "armour": 10,
         "breadth": 1,

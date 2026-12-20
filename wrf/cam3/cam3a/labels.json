@@ -154,14 +154,6 @@
 
 
 	"object_0": {
-		"label": "NXPowerGenArti",
-		"id": 901,
-		"player": 3,
-		"type": 1
-	},
-
-
-	"object_1": {
 		"label": "NXResearchLabArti",
 		"id": 1011,
 		"player": 3,
@@ -169,15 +161,15 @@
 	},
 
 
-	"object_2": {
-		"label": "NXCommandCenter",
-		"id": 170,
+	"object_1": {
+		"label": "NXPowerGenArti",
+		"id": 901,
 		"player": 3,
 		"type": 1
 	},
 
 
-	"object_3": {
+	"object_2": {
 		"label": "NXcybFac-b4",
 		"id": 240,
 		"player": 3,
@@ -185,7 +177,7 @@
 	},
 
 
-	"object_4": {
+	"object_3": {
 		"label": "NXcybFac-b2",
 		"id": 187,
 		"player": 3,
@@ -193,7 +185,7 @@
 	},
 
 
-	"object_5": {
+	"object_4": {
 		"label": "NXHvyFac-b2",
 		"id": 1065,
 		"player": 3,
@@ -201,9 +193,17 @@
 	},
 
 
-	"object_6": {
+	"object_5": {
 		"label": "NXcybFac-b3",
 		"id": 88,
+		"player": 3,
+		"type": 1
+	},
+
+
+	"object_6": {
+		"label": "NXCommandCenter",
+		"id": 170,
 		"player": 3,
 		"type": 1
 	},

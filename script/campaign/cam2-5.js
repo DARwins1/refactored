@@ -54,6 +54,7 @@ function setupDamHovers()
 		],
 		interval: camSecondsToMilliseconds(30),
 		morale: 60,
+		pullTime: camSecondsToMilliseconds(4),
 		fallback: camMakePos("damWaypoint1"),
 		repair: 67,
 		regroup: true,
@@ -82,6 +83,7 @@ function ambush2()
 {
 	camManageGroup(camMakeGroup("northCyborgs"), CAM_ORDER_ATTACK, {
 		morale: 70,
+		pullTime: camSecondsToMilliseconds(6),
 		fallback: camMakePos("COMediumFactoryAssembly"),
 		repair: 67,
 		count: -1

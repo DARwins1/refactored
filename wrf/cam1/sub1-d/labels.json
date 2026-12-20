@@ -238,6 +238,19 @@
 		"pos2": [9728, 640]
 	},
 
+	"area_16": {
+		"label": "nxGroup",
+		"pos1": [8960, 12672],
+		"pos2": [9216, 12928]
+	},
+
+
+	"area_17": {
+		"label": "nxRemoveZone",
+		"pos1": [9856, 13568],
+		"pos2": [10112, 14208]
+	},
+
 
 	"object_0": {
 		"label": "artifact1",

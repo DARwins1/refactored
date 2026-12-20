@@ -27,6 +27,8 @@ function cyborgAmbush()
 	camManageGroup(camMakeGroup("cybAmbushGroup"), CAM_ORDER_ATTACK, {
 		repair: 67,
 		regroup: true,
+		pullTime: camSecondsToMilliseconds(4),
+		fallback: camMakePos("cybAmbushGroup"),
 		count: -1
 	});
 
@@ -335,7 +337,9 @@ function eventStartLevel()
 				camMakePos("hoverPatrolPos3"),
 				camMakePos("hoverPatrolPos4"),
 			],
-			interval: camSecondsToMilliseconds(30)
+			interval: camSecondsToMilliseconds(30),
+			pullTime: camSecondsToMilliseconds(4),
+			fallback: camMakePos("COHoverAssembly"),
 	});
 
 	const TRUCK_TIME = camChangeOnDiff(camSecondsToMilliseconds((tweakOptions.ref_timerlessMode) ? 60 : 120));

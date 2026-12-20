@@ -389,6 +389,7 @@ function eventStartLevel()
 	camCompleteRequiredResearch(mis_nexusRes, CAM_NEXUS);
 
 	camSetArtifacts({
+		"NXbase2HeavyFac1": { tech: "R-Wpn-Missile-AT-IDF" }, // Harbinger Missile
 		"NXbase2HeavyFac2": { tech: "R-Wpn-Laser02" }, // Pulse Laser
 		"NXbase1VtolFacArti": { tech: "R-Wpn-Bomb-Damage03" }, // Advanced Bomb Warhead
 		"NXcommandCenter": { tech: "R-Defense-WallUpgrade09" }, // Plascrete Mk3
@@ -511,7 +512,7 @@ function eventStartLevel()
 				repairPos: camMakePos("missileSiloRetreat"),
 				count: -1,
 			},
-			templates: [cTempl.nxhserh, cTempl.nxhgaush, cTempl.nxhserh, cTempl.nxmsamh]
+			templates: [cTempl.nxhharh, cTempl.nxhgaush, cTempl.nxhharh, cTempl.nxmsamh]
 		},
 		"NXbase2CyborgFac1": {
 			assembly: "NXb2Assembly2",

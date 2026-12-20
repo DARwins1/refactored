@@ -166,14 +166,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "Armour",
-                "value": 35
+                "value": 40
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "HitPointPct",
-                "value": 35
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG"
@@ -195,14 +195,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "Armour",
-                "value": 35
+                "value": 40
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "HitPointPct",
-                "value": 35
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -225,14 +225,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "Armour",
-                "value": 35
+                "value": 40
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "HitPointPct",
-                "value": 35
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -256,14 +256,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "Armour",
-                "value": 35
+                "value": 45
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "HitPointPct",
-                "value": 35
+                "value": 45
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG"
@@ -285,14 +285,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "Armour",
-                "value": 35
+                "value": 45
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "HitPointPct",
-                "value": 35
+                "value": 45
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -315,14 +315,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "Armour",
-                "value": 35
+                "value": 45
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Cyborgs",
                 "parameter": "HitPointPct",
-                "value": 35
+                "value": 45
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -4467,14 +4467,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "Armour",
-                "value": 35
+                "value": 40
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "HitPoints",
-                "value": 35
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG"
@@ -4495,14 +4495,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "Armour",
-                "value": 35
+                "value": 40
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "HitPoints",
-                "value": 35
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -4525,14 +4525,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "Armour",
-                "value": 35
+                "value": 40
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "HitPoints",
-                "value": 35
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -4556,14 +4556,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "Armour",
-                "value": 35
+                "value": 45
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "HitPoints",
-                "value": 35
+                "value": 45
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG"
@@ -4585,14 +4585,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "Armour",
-                "value": 35
+                "value": 45
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "HitPoints",
-                "value": 35
+                "value": 45
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -4615,14 +4615,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "Armour",
-                "value": 35
+                "value": 45
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Wall",
                 "parameter": "HitPoints",
-                "value": 35
+                "value": 45
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -4732,6 +4732,24 @@
             "Emplacement-Ballista"
         ],
         "statID": "Emplacement-Ballista"
+    },
+    "R-Defense-AT-IDF": {
+        "iconID": "IMAGE_RES_DEFENCE",
+        "id": "R-Defense-AT-IDF",
+        "msgName": "RES_EMP_AT_IDF",
+        "name": "Harbinger Missile Emplacement",
+        "requiredResearch": [
+            "R-Wpn-Missile-AT-IDF"
+        ],
+        "redStructures": [
+            "Emplacement-Ballista"
+        ],
+        "researchPoints": 1200,
+        "researchPower": 450,
+        "resultStructures": [
+            "Emplacement-AT-IDF"
+        ],
+        "statID": "Emplacement-AT-IDF"
     },
     "R-Defense-HvyArtMissile": {
         "iconID": "IMAGE_RES_DEFENCE",
@@ -5374,8 +5392,7 @@
         "resultStructures": [
             "WallTower06"
         ],
-        "statID": "WallTower06",
-        "subgroupIconID": "IMAGE_RES_GRPACC"
+        "statID": "WallTower06"
     },
     "R-Defense-AASite-QuadBof": {
         "iconID": "IMAGE_RES_DEFENCE",
@@ -5790,14 +5807,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "Armour",
-                "value": 35
+                "value": 40
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "HitPoints",
-                "value": 30
+                "value": 35
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG"
@@ -5818,14 +5835,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "Armour",
-                "value": 35
+                "value": 40
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "HitPoints",
-                "value": 30
+                "value": 35
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -5848,14 +5865,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "Armour",
-                "value": 35
+                "value": 40
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "HitPoints",
-                "value": 30
+                "value": 35
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -5879,14 +5896,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "Armour",
-                "value": 35
+                "value": 45
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "HitPoints",
-                "value": 30
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG"
@@ -5908,14 +5925,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "Armour",
-                "value": 35
+                "value": 45
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "HitPoints",
-                "value": 30
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -5938,14 +5955,14 @@
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "Armour",
-                "value": 35
+                "value": 45
             },
             {
                 "class": "Building",
                 "filterParameter": "Type",
                 "filterValue": "Structure",
                 "parameter": "HitPoints",
-                "value": 30
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -7360,14 +7377,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "Armour",
-                "value": 30
+                "value": 35
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "HitPointPct",
-                "value": 30
+                "value": 35
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG"
@@ -7389,14 +7406,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "Armour",
-                "value": 30
+                "value": 35
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "HitPointPct",
-                "value": 30
+                "value": 35
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -7419,14 +7436,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "Armour",
-                "value": 30
+                "value": 35
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "HitPointPct",
-                "value": 30
+                "value": 35
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -7450,14 +7467,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "Armour",
-                "value": 30
+                "value": 40
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "HitPointPct",
-                "value": 30
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG"
@@ -7479,14 +7496,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "Armour",
-                "value": 30
+                "value": 40
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "HitPointPct",
-                "value": 30
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -7509,14 +7526,14 @@
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "Armour",
-                "value": 30
+                "value": 40
             },
             {
                 "class": "Body",
                 "filterParameter": "BodyClass",
                 "filterValue": "Droids",
                 "parameter": "HitPointPct",
-                "value": 30
+                "value": 40
             }
         ],
         "subgroupIconID": "IMAGE_RES_GRPUPG",
@@ -7940,7 +7957,7 @@
         "name": "Search & Destroy Missiles",
         "requiredResearch": [
             "R-Wpn-Missile-Accuracy01",
-            "R-Wpn-MissileBB2"
+            "R-Wpn-Missile-AT-IDF"
         ],
         "researchPoints": 2000,
         "researchPower": 450,
@@ -8219,6 +8236,26 @@
             "Missile-VTOL-BB"
         ],
         "statID": "Missile-BB"
+    },
+    "R-Wpn-Missile-AT-IDF": {
+        "iconID": "IMAGE_RES_WEAPONTECH",
+        "id": "R-Wpn-Missile-AT-IDF",
+        "keyTopic": 1,
+        "msgName": "RES_W_MIS_AT_IDF",
+        "name": "Harbinger Missile",
+        "requiredResearch": [
+            "R-Wpn-Missile2A-T",
+            "R-Wpn-MdArtMissile"
+        ],
+        "redComponents": [
+            "Rocket-Ballista"
+        ],
+        "researchPoints": 3800,
+        "researchPower": 450,
+        "resultComponents": [
+            "Missile-AT-IDF"
+        ],
+        "statID": "Missile-AT-IDF"
     },
     "R-Wpn-MdArtMissile": {
         "iconID": "IMAGE_RES_WEAPONTECH",

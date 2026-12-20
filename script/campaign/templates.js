@@ -186,6 +186,7 @@ nxmrailh: { body: "Body7ABT", prop: "hover02", weap: "RailGun2Mk1" }, // Rail Gu
 nxhgaush: { body: "Body10MBT", prop: "hover02", weap: "RailGun3Mk1" }, // Gauss Cannon Vengeance Hover
 
 nxmscouh: { body: "Body7ABT", prop: "hover02", weap: "Missile-A-T" }, // Scourge Missile Retribution Hover
+nxhharh: { body: "Body10MBT", prop: "hover02", weap: "Missile-AT-IDF" }, // Harbinger Vengeance Hover
 
 nxmdevh: { body: "Body7ABT", prop: "hover02", weap: "Missile-BB" }, // Devastator Missile Retribution Hover
 nxhdevh: { body: "Body10MBT", prop: "hover02", weap: "Missile-BB" }, // Devastator Missile Vengeance Hover

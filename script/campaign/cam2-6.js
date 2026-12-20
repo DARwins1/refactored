@@ -49,6 +49,8 @@ function southEastAttack()
 {
 	camManageGroup(camMakeGroup("southEastGroup"), CAM_ORDER_COMPROMISE, {
 		pos: camMakePos("landingZone"),
+		pullTime: camSecondsToMilliseconds(4),
+		fallback: camMakePos("southEastGroup"),
 		repair: 40,
 	});
 }
@@ -188,7 +190,7 @@ function eventStartLevel()
 			assembly: "COMediumFactoryAssembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 4,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(45)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(65)),
 			data: {
 				repair: 30,
 			},

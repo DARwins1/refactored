@@ -22,6 +22,8 @@ function sendRocketForce()
 {
 	camManageGroup(camMakeGroup("RocketForce"), CAM_ORDER_ATTACK, {
 		regroup: true,
+		pullTime: camSecondsToMilliseconds(5),
+		fallback: camMakePos("defensePos"),
 		count: -1,
 	});
 }
@@ -252,7 +254,7 @@ function eventStartLevel()
 			assembly: "NPNorthFactoryAssembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 4,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(30)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(80)),
 			data: {
 				regroup: false,
 				repair: 66,
@@ -428,6 +430,8 @@ function eventStartLevel()
 	camEnableFactory("ScavSouthFactory");
 	camManageGroup(camMakeGroup("RocketScoutForce"), CAM_ORDER_ATTACK, {
 		regroup: true,
+		pullTime: camSecondsToMilliseconds(5),
+		fallback: camMakePos("defensePos"),
 		count: -1,
 	});
 	camManageGroup(camMakeGroup("DefendForce"), CAM_ORDER_DEFEND, {

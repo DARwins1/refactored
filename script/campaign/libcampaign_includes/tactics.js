@@ -19,6 +19,8 @@
 //;;     fall back to the fallback position. If new droids are added to the group, it can recover and attack again.
 //;;   * `count` Override size of the original group. If unspecified, number of droids in the group at call time.
 //;;     Retreat on low morale and regroup is calculated against this value.
+//;;   * `pullTime` If defined, units that are attacked will move towards the `fallback` position for this amount of time. Time
+//;;     defined in milliseconds.
 //;;   * `repair` Health percentage to fall back to repair facility, if any.
 //;;   * `regroup` If set to `true`, the group will not move forward unless it has at least `count` droids in its biggest cluster.
 //;;     If `count` is set to `-1`, at least ⅔ of group's droids should be in the biggest cluster.
@@ -488,6 +490,26 @@ function __camTacticsTickForGroup(group)
 		return;
 	}
 
+	let pullIds = [];
+	if (gi.data.pullTime > 0 && camDef(gi.data.pullData))
+	{
+		let newPullData = []
+		// Go through all the recently attacked droid IDs (see events.js)
+		// Store any IDs that should still pull back
+		for (const pullInfo of gi.data.pullData)
+		{
+			if (pullInfo.returnTime > gameTime)
+			{
+				// Droid should pull away
+				pullIds.push(pullInfo.id);
+				newPullData.push(pullInfo);
+			}
+		}
+
+		// Update the pull list with the expired IDs omitted
+		gi.data.pullData = newPullData;
+	}
+
 	let groupOrder = gi.order;
 
 	let healthyDroids = rawDroids;
@@ -704,6 +726,20 @@ function __camTacticsTickForGroup(group)
 		if (droid.player === CAM_HUMAN_PLAYER)
 		{
 			camDebug("Controlling a human player's droid");
+		}
+
+		if (pullIds.includes(droid.id))
+		{
+			// This droid has been attacked recently and should pull away!
+			if (camDef(gi.data.fallback))
+			{
+				orderDroidLoc(droid, DORDER_MOVE, gi.data.fallback.x, gi.data.fallback.y);
+			}
+			else
+			{
+				camDebug("Droid ID#", droid.id, "has no position to pull back to!");
+			}
+			continue;
 		}
 
 		// NOTE: If this unit is a VTOL executing a STRIKE order, let it finish its attack before 

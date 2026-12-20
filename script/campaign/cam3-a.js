@@ -446,6 +446,8 @@ function eventStartLevel()
 		],
 		interval: camSecondsToMilliseconds(20),
 		repair: 80, // Be as annoying as possible
+		pullTime: camSecondsToMilliseconds(4),
+		fallback: camMakePos("hoverGrpPos3"),
 		repairPos: camMakePos("hoverGrpPos3")
 	});
 	camManageGroup(camMakeGroup("cybAttackers"), CAM_ORDER_ATTACK, {
@@ -454,6 +456,8 @@ function eventStartLevel()
 			camMakePos("playerLZPatrol"),
 		],
 		regroup: true,
+		pullTime: camSecondsToMilliseconds(4),
+		fallback: camMakePos("NAmbushCyborgs"),
 		count: -1,
 	});
 	camManageGroup(camMakeGroup("cybValleyPatrol"), CAM_ORDER_PATROL, {
@@ -461,7 +465,9 @@ function eventStartLevel()
 			camMakePos("NXb2Assembly"),
 			camMakePos("westEntrancePatrol"),
 			camMakePos("playerLZPatrol"),
-		]
+		],
+		pullTime: camSecondsToMilliseconds(4),
+		fallback: camMakePos("cybValleyPatrol"),
 	});
 	camManageGroup(camMakeGroup("NEDefenderGroup"), CAM_ORDER_PATROL, {
 		pos: [
@@ -474,7 +480,10 @@ function eventStartLevel()
 		repair: 60,
 		repairPos: camMakePos("NXcybFac-b3Assembly")
 	});
-	camManageGroup(camMakeGroup("NAmbushCyborgs"), CAM_ORDER_ATTACK);
+	camManageGroup(camMakeGroup("NAmbushCyborgs"), CAM_ORDER_ATTACK, {
+		pullTime: camSecondsToMilliseconds(4),
+		fallback: camMakePos("NAmbushCyborgs")
+	});
 
 	// This factory is active from the start
 	camEnableFactory("NXcybFac-b2");

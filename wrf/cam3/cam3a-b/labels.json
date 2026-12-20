@@ -90,7 +90,7 @@
 
 
 	"area_6": {
-		"label": "SPhantomFactory",
+		"label": "SEPhantomFactory",
 		"pos1": [4608, 16000],
 		"pos2": [4992, 16256]
 	},
@@ -128,6 +128,13 @@
 		"label": "structZoneS",
 		"pos1": [3584, 14208],
 		"pos2": [4608, 15232]
+	},
+
+
+	"area_12": {
+		"label": "SPhantomFactory",
+		"pos1": [896, 16000],
+		"pos2": [1408, 16256]
 	},
 
 	"radius_0": {

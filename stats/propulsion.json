@@ -37,7 +37,7 @@
         "buildPoints": 50,
         "buildPower": 10,
         "deceleration": 450,
-        "hitpointPctOfBody": 100,
+        "hitpointPctOfBody": 50,
         "id": "CyborgLegs02",
         "name": "Cyborg Propulsion II",
         "speed": 400,
@@ -63,7 +63,7 @@
     "HalfTrack02": {
         "buildPoints": 75,
         "buildPower": 100,
-        "hitpointPctOfBody": 350,
+        "hitpointPctOfBody": 250,
         "id": "HalfTrack02",
         "model": "prlhtr1.PIE",
         "name": "Half-tracks II",
@@ -94,7 +94,7 @@
         "buildPoints": 125,
         "buildPower": 250,
         "deceleration": 600,
-        "hitpointPctOfBody": 150,
+        "hitpointPctOfBody": 100,
         "id": "V-Tol02",
         "model": "DPVTOL.PIE",
         "name": "VTOL II",
@@ -142,7 +142,7 @@
     "hover02": {
         "buildPoints": 100,
         "buildPower": 150,
-        "hitpointPctOfBody": 150,
+        "hitpointPctOfBody": 100,
         "id": "hover02",
         "model": "PRLHOV1.PIE",
         "name": "Hover II",
@@ -167,7 +167,7 @@
     "tracked02": {
         "buildPoints": 125,
         "buildPower": 200,
-        "hitpointPctOfBody": 600,
+        "hitpointPctOfBody": 400,
         "id": "tracked02",
         "model": "prltrk1.PIE",
         "name": "Tracks II",
@@ -192,7 +192,7 @@
     "wheeled02": {
         "buildPoints": 50,
         "buildPower": 100,
-        "hitpointPctOfBody": 200,
+        "hitpointPctOfBody": 125,
         "id": "wheeled02",
         "model": "prlwhl1.PIE",
         "name": "Wheels II",

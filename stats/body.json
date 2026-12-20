@@ -899,8 +899,8 @@
         "weight": 150
     },
     "CybNXJmpBody": {
-        "armourHeat": 15,
-        "armourKinetic": 18,
+        "armourHeat": 8,
+        "armourKinetic": 15,
         "buildPoints": 125,
         "buildPower": 30,
         "class": "Cyborgs",

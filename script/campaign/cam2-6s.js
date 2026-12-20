@@ -14,7 +14,7 @@ function eventStartLevel()
 	setNoGoArea(mis_Labels.lz.x, mis_Labels.lz.y, mis_Labels.lz.x2, mis_Labels.lz.y2, CAM_HUMAN_PLAYER);
 	if (!tweakOptions.ref_timerlessMode)
 	{
-		setMissionTime(camChangeOnDiff(camHoursToSeconds(1)));
+		setMissionTime(camChangeOnDiff(camHoursToSeconds(1.25)));
 	}
 	camPlayVideos([{video: "MB2_6_MSG", type: CAMP_MSG}, {video: "MB2_6_MSG2", type: CAMP_MSG}, {video: "MB2_6_MSG3", type: MISS_MSG}]);
 	camSetStandardWinLossConditions(CAM_VICTORY_PRE_OFFWORLD, cam_levels.beta8.offWorld);

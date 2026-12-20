@@ -218,7 +218,7 @@ function transporterLimitReached()
 	return transporterIndex >= MIS_MAX_TRANSPORTS || (startedFromMenu && transporterIndex >= MIS_MAX_MENU_TRANSPORTS);
 }
 
-//Warn that something bad happened to the fifth transport
+//Warn that something bad happened to the transport
 function reallyDownTransporter()
 {
 	// Set the next mission to Beta 2 (to go rescue the transport)

@@ -115,6 +115,8 @@ camAreaEvent("LandingZoneTrigger", function()
 	// If the medium group is still alive, order them to attack
 	camManageGroup(baseDefendersMediumGroup, CAM_ORDER_ATTACK, {
 		regroup: true,
+		pullTime: camSecondsToMilliseconds(5),
+		fallback: camMakePos("MediumNPFactoryAssembly"),
 		count: -1,
 	});
 });

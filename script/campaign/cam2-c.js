@@ -248,7 +248,7 @@ function eventStartLevel()
 			assembly: "COHeavyFacLAssembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 4,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(70)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(90)),
 			data: {
 				repair: 20,
 			},
@@ -258,7 +258,7 @@ function eventStartLevel()
 			assembly: "COHeavyFacRAssembly",
 			order: CAM_ORDER_ATTACK,
 			groupSize: 3,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(80)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(100)),
 			data: {
 				repair: 20,
 			},
@@ -299,13 +299,13 @@ function eventStartLevel()
 		"COVtolFacLeft": {
 			order: CAM_ORDER_ATTACK,
 			groupSize: 3,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(90)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(100)),
 			templates: [cTempl.colcbv, cTempl.colpbv, cTempl.colcbv, cTempl.colpbv]
 		},
 		"COVtolFacRight": {
 			order: CAM_ORDER_ATTACK,
 			groupSize: 4,
-			throttle: camChangeOnDiff(camSecondsToMilliseconds(80)),
+			throttle: camChangeOnDiff(camSecondsToMilliseconds(90)),
 			templates: [cTempl.colagv, cTempl.colatv, cTempl.colagv, cTempl.colatv]
 		},
 	});
@@ -402,6 +402,8 @@ function eventStartLevel()
 			camMakePos("centerOfPlayerBase"),
 		],
 		interval: camSecondsToMilliseconds(40),
+		pullTime: camSecondsToMilliseconds(8),
+		fallback: camMakePos("COCyborgFactoryRAssembly"),
 	});
 
 	const TRUCK_TIME = camChangeOnDiff(camSecondsToMilliseconds((tweakOptions.ref_timerlessMode) ? 90 : 180));

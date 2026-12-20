@@ -403,17 +403,31 @@ function cam_eventAttacked(victim, attacker)
 				});
 			}
 
-			if (camDef(__camGroupInfo[victim.group]))
+			let gi = __camGroupInfo[victim.group];
+			if (camDef(gi))
 			{
-				__camGroupInfo[victim.group].lastHit = gameTime;
-				if (__camGroupInfo[victim.group].order === CAM_ORDER_PATROL)
+				gi.lastHit = gameTime;
+				// Handle patrol groups that react to attacks
+				if (gi.order === CAM_ORDER_PATROL)
 				{
-					if (camDef(__camGroupInfo[victim.group].data) &&
-						camDef(__camGroupInfo[victim.group].data.reactToAttack) &&
-						__camGroupInfo[victim.group].data.reactToAttack)
+					if (camDef(gi.data) &&
+						camDef(gi.data.reactToAttack) &&
+						gi.data.reactToAttack)
 					{
-						__camGroupInfo[victim.group].order = CAM_ORDER_ATTACK;
+						gi.order = CAM_ORDER_ATTACK;
 					}
+				}
+
+				// Mark units that pull back when attacked
+				if (camDef(gi.data.pullTime) && gi.data.pullTime > 0)
+				{
+					let pullInfo = {id: victim.id, returnTime: gameTime + gi.data.pullTime};
+					if (!camDef(gi.data.pullData))
+					{
+						gi.data.pullData = [];
+					}
+					gi.data.pullData.push(pullInfo);
+					
 				}
 			}
 		}

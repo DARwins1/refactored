@@ -296,7 +296,7 @@ function eventStartLevel()
 		"NX-SEFactory": {
 			assembly: "NX-SEFactoryAssembly",
 			order: CAM_ORDER_PATROL,
-			groupSize: 4,
+			groupSize: 6,
 			throttle: camChangeOnDiff(camSecondsToMilliseconds(120)),
 			data: {
 				pos: [
@@ -310,7 +310,7 @@ function eventStartLevel()
 				repairPos: camMakePos("NX-SEFactoryAssembly"),
 				count: -1,
 			},
-			templates: [cTempl.nxhgaush, cTempl.nxhserh]
+			templates: [cTempl.nxhgaush, cTempl.nxhserh, cTempl.nxhharh]
 		},
 		"NX-SECyborgFactory": {
 			assembly: "NX-SECyborgFactoryAssembly",

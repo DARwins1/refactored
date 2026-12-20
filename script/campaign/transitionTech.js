@@ -317,7 +317,7 @@ const mis_gammaResearchNew = [
 	"R-Cyborg-Hvywpn-RailGunner", "R-Defense-Rail2", "R-Defense-WallTower-Rail2",
 	"R-Wpn-Rail-Damage02", "R-Wpn-Rail-ROF02", 
 	"R-Wpn-MissileBB2", // Artifact
-	"R-Wpn-Missile-Damage03", "R-Wpn-Missile-Accuracy02",
+	"R-Wpn-Missile-Damage03",
 	"R-Wpn-AAGun-Damage06", // Artifact
 	"R-Wpn-AAGun-ROF06",
 	"R-Wpn-Howitzer03-Rot", // Artifact
@@ -336,7 +336,8 @@ const mis_gammaResearchNew = [
 	"R-Defense-WallUpgrade09", // Artifact
 	"R-Struc-Materials09",
 	"R-Wpn-Bomb-Damage03", // Artifact
-	
+	"R-Wpn-Missile-AT-IDF", // Artifact
+	"R-Defense-AT-IDF", "R-Wpn-Missile-Accuracy02",
 	"R-Wpn-HvArtMissile", // Artifact
 	"R-Defense-HvyArtMissile", "R-Wpn-Missile-ROF03",
 

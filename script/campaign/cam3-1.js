@@ -309,7 +309,7 @@ function eventStartLevel()
 	camSetStandardWinLossConditions(CAM_VICTORY_OFFWORLD, cam_levels.gamma3, {
 		area: "RTLZ",
 		playLzReminder: false,
-		reinforcements: camMinutesToSeconds(3),
+		reinforcements: camMinutesToSeconds(2),
 		callback: "unitsInValley"
 	});
 
@@ -399,6 +399,8 @@ function eventStartLevel()
 	// This group is active immediately.
 	camManageGroup(camMakeGroup("lzAttackCyborgs"), CAM_ORDER_ATTACK, {
 		regroup: true,
+		pullTime: camSecondsToMilliseconds(4),
+		fallback: camMakePos("healthRetreatPos"),
 		count: -1,
 	});
 	getCountdown();

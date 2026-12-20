@@ -59,6 +59,12 @@
 	},
 
 
+	"position_10": {
+		"label": "eastFallbackPos",
+		"pos": [5184, 6892]
+	},
+
+
 	"area_0": {
 		"label": "landingZone",
 		"pos1": [1536, 640],
@@ -150,6 +156,22 @@
 	"object_2": {
 		"label": "NXartiFlamer",
 		"id": 427,
+		"player": 3,
+		"type": 0
+	},
+
+
+	"object_3": {
+		"label": "NXEharbinger",
+		"id": 431,
+		"player": 3,
+		"type": 0
+	},
+
+
+	"object_4": {
+		"label": "NXWharbinger",
+		"id": 432,
 		"player": 3,
 		"type": 0
 	},

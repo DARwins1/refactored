@@ -11,6 +11,7 @@ const mis_newParadigmRes = [
 	"R-Wpn-Mortar-ROF01", "R-Struc-RprFac-Upgrade01",
 ];
 var npCommander;
+var nxGroupST;
 
 camAreaEvent("causeWayTrig", function(droid)
 {
@@ -85,6 +86,8 @@ function groupOrders()
 	// Ambush Groups
 	camManageGroup(camMakeGroup("MRL1"), CAM_ORDER_ATTACK, {
 		repair: 80,
+		pullTime: camSecondsToMilliseconds(4),
+		fallback: camMakePos("genRetreatPoint"),
 	});
 	camManageGroup(camMakeGroup("IDF1"), CAM_ORDER_ATTACK);
 	camManageGroup(camMakeGroup("IDF2"), CAM_ORDER_ATTACK);
@@ -92,6 +95,7 @@ function groupOrders()
 	// Hover Groups
 	camManageGroup(camMakeGroup("hoversAttack"), CAM_ORDER_ATTACK, {
 		pos: camMakePos("attackPoint"),
+		pullTime: camSecondsToMilliseconds(4),
 		fallback: camMakePos("genRetreatPoint"),
 		morale: 50,
 		regroup: false
@@ -104,7 +108,9 @@ function groupOrders()
 			camMakePos("hoverDefense4")
 		],
 		interval: camMinutesToMilliseconds(1.5),
-		repair: 70
+		repair: 70,
+		pullTime: camSecondsToMilliseconds(4),
+		fallback: camMakePos("genRetreatPoint")
 	});
 
 	// Cyborg base patrols
@@ -114,7 +120,9 @@ function groupOrders()
 			camMakePos("cybRetreatPoint"),
 			camMakePos("NPLZ1")
 		],
-		repair: 66
+		repair: 66,
+		pullTime: camSecondsToMilliseconds(6),
+		fallback: camMakePos("NPFactoryNEAssembly")
 	});
 
 	camEnableFactory("NPFactoryW");
@@ -136,6 +144,55 @@ function aggroNPCommander()
 {
 	camManageGroup(npCommander, CAM_ORDER_ATTACK, {repair: 50});
 }
+
+function camEnemyBaseEliminated_NPNorthEastGroup()
+{
+	for (const droid of enumGroup(nxGroupST))
+	{
+		// Quietly remove all NEXUS units so they don't participate in the final attack
+		camSafeRemoveObject(droid);
+	}
+}
+
+// Needed to ensure the NEXUS units fleeing can be triggered after a save/load
+function eventGameLoaded()
+{
+	if (groupSize(nxGroupST) > 0)
+	{
+		addLabel({type: GROUP, id: nxGroupST}, "nxGroupST", false);
+		resetLabel("nxGroupST", CAM_HUMAN_PLAYER); // subscribe for eventGroupSeen
+	}
+}
+
+// If the NEXUS units are spotted, make them flee
+function eventGroupSeen(viewer, group)
+{
+	if (group === nxGroupST)
+	{
+		camCallOnce("nexusFlee");
+	}
+}
+
+function nexusFlee()
+{
+	const escapePos = camMakePos("nxRemoveZone");
+	const droids = enumGroup(nxGroupST);
+	for (const droid of droids)
+	{
+		// Move towards the escape trigger
+		orderDroidLoc(droid, DORDER_MOVE, escapePos.x, escapePos.y);
+	}
+}
+
+// Quietly remove the NEXUS droids when reaching the trigger
+camAreaEvent("nxRemoveZone", function(droid)
+{
+	const droids = enumDroid(CAM_NEXUS);
+	for (const droid of droids)
+	{
+		camSafeRemoveObject(droid);
+	}
+});
 
 function eventStartLevel()
 {
@@ -161,6 +218,9 @@ function eventStartLevel()
 	});
 
 	camCompleteRequiredResearch(mis_newParadigmRes, CAM_NEW_PARADIGM);
+	camCompleteRequiredResearch(mis_newParadigmRes, CAM_NEXUS);
+
+	setAlliance(CAM_NEXUS, CAM_NEW_PARADIGM, true);
 
 	camSetEnemyBases({
 		"NPSouthEastGroup": {
@@ -344,6 +404,11 @@ function eventStartLevel()
 			truckDroid: getObject("npTruck4"),
 			structset: camAreaToStructSet("NPLZBaseCleanup")
 	});
+
+	// Set up this sight trigger group
+	nxGroupST = camMakeGroup(getObject("nxGroup"));
+	addLabel({type: GROUP, id: nxGroupST}, "nxGroupST", false);
+	resetLabel("nxGroupST", CAM_HUMAN_PLAYER); // subscribe for eventGroupSeen
 
 	hackAddMessage("C1D_OBJ1", PROX_MSG, CAM_HUMAN_PLAYER, false);
 
